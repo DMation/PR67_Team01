@@ -1,0 +1,7 @@
+/data/
+*.zip
+.DS_Store
+.idea/
+.vscode/
+config.local.php
+.env
